@@ -1,0 +1,30 @@
+{
+  "chain_ptm": [0.82,0.71,0.8],
+  "chain_pair_pae_min": [
+    [null,3.01,15.36],
+    [null,null,18.66],
+    [null,null,null]
+  ],
+  "chain_pair_pde_min": [
+    [null,1.96,7.44],
+    [null,null,8.48],
+    [null,null,null]
+  ],
+  "chain_pair_pae": [
+    [null,16.81,22.68],
+    [null,null,24.4],
+    [null,null,null]
+  ],
+  "chain_pair_pde": [
+    [null,6.21,11.87],
+    [null,null,11.52],
+    [null,null,null]
+  ],
+  "overall_plddt": 0.8138,
+  "overall_pde": 5.7275,
+  "overall_pae": 13.723,
+  "ptm": 0.7250847816467285,
+  "iptm": 0.3953235149383545,
+  "has_clash": false,
+  "ranking_score": 0.4613
+}
